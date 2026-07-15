@@ -33,3 +33,6 @@ export const removeNote = async (id)=>{
 export const removeAllNotes = async ()=>{
     await saveDB({notes:[]})
 }
+
+
+// to show the branching and merging of the code
